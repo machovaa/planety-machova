@@ -1,0 +1,204 @@
+body {
+    background: #181c2c;
+    color: #f6f6f6;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header-bar {
+    background: #233057;
+    padding: 32px 0;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.header-bar h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #8ecaff;
+    letter-spacing: 2px;
+}
+
+.planet-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.planet-card {
+    width: 400px;
+    background: #d4eafc;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(0, 60, 120, 0.15);
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.planet-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+}
+
+.planet-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #233057;
+    background: #d4eafc;
+    padding: 18px 0 18px 24px;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+    text-align: left;
+    margin: 0;
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+@media (max-width: 900px) {
+    .planet-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .planet-card {
+        width: 95vw;
+        max-width: 400px;
+    }
+}
+
+.table-section {
+    max-width: 900px;
+    margin: 0 auto 60px auto;
+    background: #23294a;
+    padding: 32px 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+}
+
+.table-section h2 {
+    text-align: center;
+    color: #8ecaff;
+    margin-bottom: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    font-size: 1rem;
+}
+
+thead th {
+    background: #e5ecfa;
+    color: #233057;
+    border: 1px solid #bcd7eb;
+    padding: 10px 6px;
+    font-size: 1.07em;
+    font-weight: bold;
+    text-align: center;
+}
+
+tbody td {
+    padding: 8px 10px;
+    border: 1px solid #c0c0c0;
+    text-align: center;
+    font-size: 1em;
+}
+
+tbody tr:nth-child(odd) {
+    background: #fff;
+}
+
+tbody tr:nth-child(even) {
+    background: #c8e3f9;
+}
+
+tbody tr:nth-child(3n) {
+    background: #ffeaee;
+}
+
+tbody td:nth-child(2),
+tbody td:nth-child(5),
+tbody td:nth-child(8) {
+    font-weight: bold;
+    color: #233057;
+}
+
+tbody td:nth-child(2) {
+    font-style: italic;
+}
+
+tbody td:nth-child(8) {
+    font-style: italic;
+}
+
+tbody td:nth-child(5) {
+    font-style: italic;
+}
+
+tbody tr td:first-child {
+    color: #233057;
+    font-weight: bold;
+}
+
+table b {
+    font-weight: bold;
+    color: #233057;
+}
+
+@media (max-width: 700px) {
+    .table-section {
+        padding: 10px 2vw;
+    }
+    table {
+        font-size: 0.85rem;
+    }
+}
+tbody td {
+    padding: 8px 10px;
+    border: 1px solid #c0c0c0;
+    text-align: center;
+    font-size: 1em;
+    color: #111;
+    font-weight: normal;
+}
+
+tbody td:nth-child(2),
+tbody td:nth-child(5),
+tbody td:nth-child(8) {
+    font-weight: bold;
+}
+
+table b {
+    font-weight: bold;
+    color: #111;
+}
+
+tbody tr td:first-child {
+    color: #111;
+    font-weight: normal;
+}
+
+table b {
+    font-weight: bold;
+    color: #233057;
+}
+
+@media (max-width: 700px) {
+    .table-section {
+        padding: 10px 2vw;
+    }
+    table {
+        font-size: 0.85rem;
+    }
+}
